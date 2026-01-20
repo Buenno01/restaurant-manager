@@ -1,0 +1,29 @@
+{
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint",
+    "lint:fix": "eslint --fix"
+  },
+  "dependencies": {
+    "next": "^16.1.4",
+    "react": "^19.2.3",
+    "react-dom": "^19.2.3"
+  },
+  "name": "restaurant-manager",
+  "version": "1.0.0",
+  "description": "This app manages orders, stocks and order routing",
+  "homepage": "https://github.com/Buenno01/restaurant-manager#readme",
+  "bugs": {
+    "url": "https://github.com/Buenno01/restaurant-manager/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Buenno01/restaurant-manager.git"
+  },
+  "license": "MIT",
+  "author": "Buenno01",
+  "type": "commonjs",
+  "main": "index.js"
+}
