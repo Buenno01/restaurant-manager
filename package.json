@@ -27,6 +27,6 @@
   },
   "license": "MIT",
   "author": "Buenno01",
-  "type": "commonjs",
+  "type": "module",
   "main": "index.js"
 }
